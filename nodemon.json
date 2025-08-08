@@ -1,0 +1,6 @@
+{
+    "watch":["src/", "*.ts"],
+    "ext":".ts,.js,.json",
+    "ignore":["node_modules","dist/","*.test.ts"],
+    "exec":"node --loader ts-node/esm ./src/index.ts"
+}
